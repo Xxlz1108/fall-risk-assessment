@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>测测你的"底盘"有多稳？ | 清华长庚医院 × 时光运动圈</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'warm-orange': '#FF8A3D',
+                        'warm-orange-deep': '#F26B1A',
+                        'medical-blue': '#2F6FE0',
+                        'medical-blue-deep': '#1E4FAE',
+                        'cream': '#FFF8EC',
+                        'cream-deep': '#FFF1D6',
+                        'paper': '#FFFCF7',
+                        'ink': '#1F2937',
+                        'ink-soft': '#374151',
+                        'risk-low': '#16A34A',
+                        'risk-mid': '#F59E0B',
+                        'risk-high': '#DC2626',
+                        'tip-yellow': '#FFF4CC',
+                        'tip-yellow-deep': '#FCE588'
+                    },
+                    fontFamily: {
+                        sans: ['"PingFang SC"', '"Microsoft YaHei"', '"Heiti SC"', 'system-ui', 'sans-serif']
+                    }
+                }
+            }
+        };
+    </script>
+</head>
+<body class="bg-cream text-ink font-sans select-none">
+    <!-- 主容器（移动端优先，PC端居中显示手机视图，限制为视口高度，仅结果页允许内部滚动） -->
+    <div id="app" data-page="landing" class="mx-auto max-w-[480px] bg-paper shadow-2xl relative">
+        <!-- 页面将由 JS 动态注入 -->
+    </div>
+
+    <script type="module" src="./js/main.js"></script>
+</body>
+</html>
